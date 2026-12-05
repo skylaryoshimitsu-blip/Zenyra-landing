@@ -37,29 +37,6 @@ export function Hero({ onJoinBeta, onLearnMore }: HeroProps) {
               Learn How It Works
             </button>
           </div>
-          <div className="mt-16 relative">
-            <div className="absolute inset-0 bg-gradient-to-t from-white via-transparent to-transparent z-10"></div>
-            <div className="bg-white rounded-2xl shadow-2xl p-8 max-w-4xl mx-auto border border-gray-200">
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-                <div>
-                  <div className="text-3xl font-bold text-blue-600 mb-1">3.7x</div>
-                  <div className="text-sm text-gray-600">Spread between top and bottom producer, two full weeks</div>
-                </div>
-                <div>
-                  <div className="text-3xl font-bold text-purple-600 mb-1">7 of 8</div>
-                  <div className="text-sm text-gray-600">Established agents with a 30%+ swing — invisible without tracking</div>
-                </div>
-                <div>
-                  <div className="text-3xl font-bold text-blue-600 mb-1">$80,212</div>
-                  <div className="text-sm text-gray-600">Two-week team revenue, only visible in hindsight without daily tracking</div>
-                </div>
-                <div>
-                  <div className="text-3xl font-bold text-purple-600 mb-1">$10,027</div>
-                  <div className="text-sm text-gray-600">Average per-agent revenue — most agents aren't near it</div>
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
