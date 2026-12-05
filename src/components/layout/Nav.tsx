@@ -14,9 +14,11 @@ export function Nav() {
   return (
     <nav className="bg-zen-navy text-white">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4 md:px-8 md:py-5">
-        <Link to="/" className="flex items-center gap-2.5 font-display text-lg font-bold md:text-xl">
-          <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-zen-violet text-sm md:h-8 md:w-8">Z</span>
-          Zenyra Intelligence
+        <Link to="/" aria-label="Zenyra Intelligence home" className="flex items-center gap-3">
+          <img src="/brand/zenyra-mark.png" alt="" width="256" height="183" className="h-8 w-auto md:h-9" />
+          {/* Lettering cut from the logo artwork so it matches exactly; one line on desktop, ZENYRA only on phones. */}
+          <img src="/brand/zenyra-word-on-dark.png" alt="" width="726" height="96" className="h-4 w-auto md:hidden" />
+          <img src="/brand/zenyra-wordline-on-dark.png" alt="" width="1776" height="96" className="hidden h-[18px] w-auto md:block" />
         </Link>
 
         <div className="hidden items-center gap-7 text-[15px] md:flex">
