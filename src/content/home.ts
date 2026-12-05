@@ -63,8 +63,7 @@ export const home = {
         title: 'Licensing prep and new-agent training',
         body: '',
         live: true,
-        // TODO: replace with the Medicare Mastery enrollment URL.
-        cta: { label: 'Enroll now →', to: '/book' },
+        cta: { label: 'Enroll now →', to: 'https://www.medicaremastery.app/' },
       },
     ] as Card[],
     servicesHeading: 'Or we build it for you',

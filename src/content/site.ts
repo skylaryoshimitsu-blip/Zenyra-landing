@@ -4,8 +4,8 @@ export const site = {
   name: 'Zenyra Intelligence',
   email: 'team@zenyra.app',
   originLine: 'Built inside Medicare. Built for what actually happens.',
-  /** Set once the Cal.com account exists; /book shows a fallback until then. */
-  bookingUrl: '',
+  bookingUrl: 'https://cal.com/zenyra/30min',
+  medicareMasteryUrl: 'https://www.medicaremastery.app/',
 };
 
 export const meta: Record<'home' | 'insurance' | 'audit' | 'book', PageMeta> = {

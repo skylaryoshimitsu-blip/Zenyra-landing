@@ -1,3 +1,4 @@
+/** `to` is a site path (/audit) or a full URL (https://…), which opens in a new tab. */
 export type Cta = { label: string; to: string };
 
 export type PageMeta = { title: string; description: string };

@@ -42,8 +42,7 @@ export const insurance = {
         title: 'Get new agents licensed and on the phones',
         body: 'State exam prep, Medicare telesales training and career guidance in one program.',
         live: true,
-        // TODO: replace with the Medicare Mastery enrollment URL.
-        cta: { label: 'Enroll now', to: '/book' },
+        cta: { label: 'Enroll now', to: 'https://www.medicaremastery.app/' },
       },
     ] as Card[],
   },
