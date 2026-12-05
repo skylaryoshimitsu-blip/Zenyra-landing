@@ -1,12 +1,14 @@
 import { home } from '../content/home';
-import { site } from '../content/site';
+import { meta, site } from '../content/site';
 import { CtaLink } from '../components/ui/CtaLink';
 import { LiveTag } from '../components/ui/LiveTag';
+import { usePageMeta } from '../lib/usePageMeta';
 
 const dot = { amber: 'bg-[#FFB547]', violet: 'bg-zen-violet', mint: 'bg-zen-mint' } as const;
 const routerTone = ['text-zen-violet-dark', 'text-[#0E8A63]', 'text-[#B4570B]'];
 
 export function Home() {
+  usePageMeta(meta.home);
   const { hero, router, idea, products, work, founder, closing } = home;
   const cases = work.cases.filter((c) => c.published);
 

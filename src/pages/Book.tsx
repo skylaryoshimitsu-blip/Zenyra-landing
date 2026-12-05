@@ -1,6 +1,8 @@
-import { site } from '../content/site';
+import { meta, site } from '../content/site';
+import { usePageMeta } from '../lib/usePageMeta';
 
 export function Book() {
+  usePageMeta(meta.book);
   const embed = `${site.bookingUrl}?embed=true&layout=month_view&theme=light`;
 
   return (

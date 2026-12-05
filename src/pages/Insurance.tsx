@@ -1,8 +1,11 @@
 import { insurance } from '../content/insurance';
 import { CtaLink } from '../components/ui/CtaLink';
 import { LiveTag } from '../components/ui/LiveTag';
+import { usePageMeta } from '../lib/usePageMeta';
+import { meta } from '../content/site';
 
 export function Insurance() {
+  usePageMeta(meta.insurance);
   const { hero, jobs, proof, audit, faq } = insurance;
 
   return (

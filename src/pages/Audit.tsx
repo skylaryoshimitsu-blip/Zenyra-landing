@@ -5,6 +5,8 @@ import { guessMapping, missingFields, parseCsv, toRows } from '../lib/audit/pars
 import { forServer, peakWindow, summarize } from '../lib/audit/summarize';
 import { sampleRows } from '../lib/audit/sample';
 import type { AuditRow, AuditSummary, FieldKey, Mapping, Move } from '../lib/audit/types';
+import { usePageMeta } from '../lib/usePageMeta';
+import { meta } from '../content/site';
 
 const usd = (x: number) => `$${Math.round(x).toLocaleString('en-US')}`;
 const pct = (x: number) => `${Math.round(x * 100)}%`;
@@ -13,6 +15,7 @@ const hourLabel = (h: number) => `${((h + 11) % 12) + 1}${h < 12 ? 'am' : 'pm'}`
 type Source = { kind: 'file'; name: string; headers: string[]; data: Record<string, string>[] } | { kind: 'sample' };
 
 export function Audit() {
+  usePageMeta(meta.audit);
   const [source, setSource] = useState<Source | null>(null);
   const [mapping, setMapping] = useState<Mapping>({});
   const [editing, setEditing] = useState(false);
