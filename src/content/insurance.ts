@@ -48,8 +48,8 @@ export const insurance = {
   },
 
   proof: {
-    /** Hidden until the attorney confirms these findings can run without numbers. */
-    published: false,
+    /** Anonymous by design: no agency name, no figures. */
+    published: true,
     label: 'From a live pilot on a Medicare telesales floor',
     heading: 'What the data showed in the first weeks',
     items: [

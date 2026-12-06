@@ -118,10 +118,10 @@ export function Home() {
       {cases.length > 0 && (
         <section className="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-16 md:px-8">
           <h2 className="font-display text-3xl font-bold md:text-4xl">{work.heading}</h2>
-          <div className="grid gap-5 md:grid-cols-2">
+          <div className="grid gap-5 md:grid-cols-3">
             {cases.map((c) => (
               <article key={c.label} className="overflow-hidden rounded-[18px] border border-zen-border bg-white">
-                <div className="flex h-48 items-center justify-center bg-[#E9EBF5] text-sm text-[#6A7190]">{c.imageNote}</div>
+                {c.image && <img src={c.image} alt="" className="h-48 w-full object-cover object-top" loading="lazy" />}
                 <div className="flex flex-col gap-2 p-6">
                   <p className="text-[13px] font-semibold text-zen-violet-dark">{c.label}</p>
                   <h3 className="font-display text-[22px] font-bold">{c.title}</h3>

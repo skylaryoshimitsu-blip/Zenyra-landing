@@ -17,8 +17,9 @@ export type CaseStudy = {
   title: string;
   body: string;
   credit?: string;
-  imageNote: string;
-  /** Keep false until the client has said yes; unpublished cases are not rendered. */
+  /** Screenshot path under /public; the card shows no image area until one is added. */
+  image?: string;
+  /** Unpublished cases are not rendered. */
   published: boolean;
 };
 
