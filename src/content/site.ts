@@ -8,7 +8,7 @@ export const site = {
   medicareMasteryUrl: 'https://www.medicaremastery.app/',
 };
 
-export const meta: Record<'home' | 'insurance' | 'audit' | 'book' | 'operators' | 'products' | 'services' | 'work' | 'about', PageMeta> = {
+export const meta: Record<'home' | 'insurance' | 'audit' | 'book' | 'operators' | 'products' | 'services' | 'work' | 'about' | 'insights', PageMeta> = {
   home: {
     title: 'Zenyra Intelligence — Decision systems for teams that run on numbers',
     description:
@@ -43,6 +43,10 @@ export const meta: Record<'home' | 'insurance' | 'audit' | 'book' | 'operators' 
   about: {
     title: 'About — Zenyra Intelligence',
     description: 'Built inside Medicare by a founder who spent nine years on the phones. Built for what actually happens.',
+  },
+  insights: {
+    title: 'Insights — Medicare Agency Data and Analysis | Zenyra Intelligence',
+    description: 'Data-driven notes for Medicare agency owners on commissions, carriers and enrollment, with sources on every post.',
   },
   book: {
     title: 'Book a call — Zenyra Intelligence',

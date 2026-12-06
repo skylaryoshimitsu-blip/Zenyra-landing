@@ -9,6 +9,8 @@ import { Products } from './pages/Products';
 import { Services } from './pages/Services';
 import { Work } from './pages/Work';
 import { About } from './pages/About';
+import { Insights } from './pages/Insights';
+import { InsightPost } from './pages/InsightPost';
 import { ComingSoon } from './pages/ComingSoon';
 
 export default function App() {
@@ -24,6 +26,8 @@ export default function App() {
         <Route path="/services" element={<Services />} />
         <Route path="/work" element={<Work />} />
         <Route path="/about" element={<About />} />
+        <Route path="/insights" element={<Insights />} />
+        <Route path="/insights/:slug" element={<InsightPost />} />
         <Route path="*" element={<ComingSoon title="Page not found" />} />
       </Route>
     </Routes>

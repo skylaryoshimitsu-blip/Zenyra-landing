@@ -3,6 +3,8 @@ import { meta, site } from '../content/site';
 import { CtaLink } from '../components/ui/CtaLink';
 import { LiveTag } from '../components/ui/LiveTag';
 import { usePageMeta } from '../lib/usePageMeta';
+import { useInsights } from '../lib/insights';
+import { InsightCard } from '../components/InsightCard';
 
 const dot = { amber: 'bg-[#FFB547]', violet: 'bg-zen-violet', mint: 'bg-zen-mint' } as const;
 const routerTone = ['text-zen-violet-dark', 'text-[#0E8A63]', 'text-[#B4570B]'];
@@ -11,6 +13,7 @@ export function Home() {
   usePageMeta(meta.home);
   const { hero, router, idea, products, work, founder, closing } = home;
   const cases = work.cases.filter((c) => c.published);
+  const insights = useInsights();
 
   return (
     <>
@@ -152,6 +155,21 @@ export function Home() {
                   {c.credit && <p className="text-sm text-[#6A7190]">{c.credit}</p>}
                 </div>
               </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Latest insights: shows once at least one post is published */}
+      {!!insights?.length && (
+        <section className="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-16 md:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <h2 className="font-display text-3xl font-extrabold leading-tight md:text-[44px]">Latest insights</h2>
+            <CtaLink to="/insights" variant="text">All insights →</CtaLink>
+          </div>
+          <div className="grid gap-5 md:grid-cols-3">
+            {insights.slice(0, 3).map((p) => (
+              <InsightCard key={p.slug} post={p} />
             ))}
           </div>
         </section>
