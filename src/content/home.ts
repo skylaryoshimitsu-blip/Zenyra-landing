@@ -3,13 +3,21 @@ import type { Card, CaseStudy, Cta } from './types';
 export const home = {
   hero: {
     eyebrow: 'Sales and operations intelligence',
-    headline: 'Decision systems for teams that run on numbers.',
+    headline: 'Decision systems for teams',
+    headlineAccent: 'that run on numbers.',
     subhead:
       'Zenyra Intelligence turns your sales, call and operations data into the next right move. Built by a former Medicare agent who lived the problem.',
     primary: { label: 'Get a free revenue audit', to: '/audit' } as Cta,
     secondary: { label: 'Book a call', to: '/book' } as Cta,
     movesTitle: "Today's moves",
     movesTag: 'Example',
+    // True facts only; no client numbers.
+    stats: [
+      { value: '11', label: 'SalesPlates checked on every scored call' },
+      { value: '3', label: 'Next moves from one CSV, in seconds' },
+      { value: '0', label: 'Files uploaded. Your audit stays in your browser' },
+      { value: '4', label: 'Tools live: Board, Call Scorer, Pipeline, Medicare Mastery' },
+    ],
     moves: [
       { title: 'Move two dialers to ancillary from 12–3pm ET', note: 'Your best close window this week', tone: 'amber' },
       { title: 'Coach Agent 4 on the benefits review', note: 'Three calls this week lost at the same step', tone: 'violet' },
@@ -83,6 +91,7 @@ export const home = {
         label: 'Medicare telesales floor',
         title: 'Found the product mix and the hours that were leaving money on the table',
         body: 'A live pilot surfaced an underused ancillary line, a midday close window and heavy reliance on one carrier.',
+        image: '/shots/board-leaderboard.webp',
         published: true,
       },
       {
@@ -90,6 +99,7 @@ export const home = {
         title: '6 machines, 3 sites, and the shopping list writes itself',
         body: "Daily insights, item goals and restock lists posted to the owner's phone before every route.",
         credit: 'Jor-el R., owner',
+        image: '/shots/vending-items.webp',
         published: true,
       },
       {
@@ -97,6 +107,7 @@ export const home = {
         title: 'Website rebuild for a disaster-relief contractor',
         body: 'Moved the company site off a page builder onto a fast custom build, redesigned page by page.',
         credit: 'Clyde O.',
+        image: '/shots/drscc-home.webp',
         published: true,
       },
     ] as CaseStudy[],

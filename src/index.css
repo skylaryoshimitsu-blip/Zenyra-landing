@@ -2,6 +2,29 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer utilities {
+  .font-display {
+    letter-spacing: -0.025em;
+  }
+  /* Blue-to-purple text, as on the original landing page */
+  .text-gradient {
+    background-image: linear-gradient(90deg, #2563eb, #7c3aed);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .bg-gradient-brand {
+    background-image: linear-gradient(90deg, #2563eb, #7c3aed);
+  }
+  .bg-hero {
+    background: radial-gradient(1200px 500px at 85% 10%, #ede9fe 0%, transparent 60%),
+      radial-gradient(900px 400px at 10% 90%, #e0e7ff 0%, transparent 60%), #f8f9fd;
+  }
+  .shadow-card {
+    box-shadow: 0 1px 2px rgba(16, 21, 43, 0.04), 0 12px 32px -12px rgba(16, 21, 43, 0.12);
+  }
+}
+
 /* Audit report "Download PDF" uses the browser's print-to-PDF. */
 @media print {
   nav,

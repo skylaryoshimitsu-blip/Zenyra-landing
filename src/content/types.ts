@@ -10,6 +10,8 @@ export type Card = {
   cta?: Cta;
   /** Shows a small "Live" tag next to the eyebrow. */
   live?: boolean;
+  /** Screenshot path under /public. */
+  image?: string;
 };
 
 export type CaseStudy = {

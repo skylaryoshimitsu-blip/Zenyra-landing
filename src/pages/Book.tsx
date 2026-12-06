@@ -7,10 +7,10 @@ export function Book() {
 
   return (
     <>
-      <section className="bg-zen-navy text-white">
+      <section className="bg-hero">
         <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 pb-12 pt-10 md:px-8 md:pt-14">
-          <h1 className="font-display text-4xl font-bold tracking-tight md:text-5xl">Book a call</h1>
-          <p className="max-w-2xl text-lg leading-relaxed text-zen-mist">
+          <h1 className="font-display text-4xl font-extrabold tracking-tight md:text-5xl">Book a call</h1>
+          <p className="max-w-2xl text-lg leading-relaxed text-zen-muted">
             30 minutes on your agency or operation: where the numbers are leaking and what we'd build first.
           </p>
         </div>

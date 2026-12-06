@@ -52,26 +52,26 @@ export function Audit() {
 
   return (
     <>
-      <section className="bg-zen-navy text-white">
+      <section className="bg-hero">
         <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 pb-12 pt-10 md:px-8 md:pt-14">
-          <p className="text-sm font-semibold uppercase tracking-[0.12em] text-[#A99FFF]">{audit.eyebrow}</p>
-          <h1 className="max-w-3xl font-display text-4xl font-bold tracking-tight md:text-5xl">
+          <p className="text-sm font-semibold uppercase tracking-[0.12em] text-zen-blue">{audit.eyebrow}</p>
+          <h1 className="max-w-3xl font-display text-4xl font-extrabold tracking-tight md:text-5xl">
             {summary ? audit.report.ready : audit.intro.heading}
           </h1>
           {source ? (
             <div className="flex flex-wrap items-center gap-2.5 text-sm">
-              <span className="rounded-full border border-zen-line bg-zen-navy-2 px-3.5 py-2 text-zen-mist">
+              <span className="rounded-full border border-zen-border bg-white px-3.5 py-2 text-zen-muted">
                 {source.kind === 'sample' ? 'Sample data: made-up numbers' : `${source.name} · ${source.data.length} rows`}
               </span>
-              <span className="rounded-full bg-[#123A31] px-3.5 py-2 text-[#6FE3BB]">{audit.report.browserOnly}</span>
-              <button type="button" onClick={reset} className="no-print px-2 py-2 font-semibold text-[#A99FFF] hover:text-white">
+              <span className="rounded-full bg-[#E5F4E4] px-3.5 py-2 text-[#0E6B4C]">{audit.report.browserOnly}</span>
+              <button type="button" onClick={reset} className="no-print px-2 py-2 font-semibold text-zen-blue hover:text-[#2E2596]">
                 Start over
               </button>
             </div>
           ) : (
             <>
-              <p className="max-w-2xl text-lg leading-relaxed text-zen-mist">{audit.intro.body}</p>
-              <p className="max-w-2xl text-[15px] text-zen-dim">{audit.intro.fine}</p>
+              <p className="max-w-2xl text-lg leading-relaxed text-zen-muted">{audit.intro.body}</p>
+              <p className="max-w-2xl text-[15px] text-zen-muted">{audit.intro.fine}</p>
             </>
           )}
         </div>
@@ -358,7 +358,7 @@ function Report({ summary, sample }: { summary: AuditSummary; sample: boolean })
               <button type="button" onClick={() => window.print()} className="mt-2 rounded-xl bg-zen-violet px-5 py-3.5 font-semibold hover:bg-[#6a5af0]">
                 Download PDF
               </button>
-              <CtaLink to="/book" variant="outline-dark">Book a call</CtaLink>
+              <CtaLink to="/book" variant="on-color">Book a call</CtaLink>
             </>
           ) : (
             <form onSubmit={unlock} className="flex flex-col gap-2.5">

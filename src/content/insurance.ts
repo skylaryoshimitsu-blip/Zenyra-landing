@@ -3,7 +3,8 @@ import type { Card, Cta, Faq } from './types';
 export const insurance = {
   hero: {
     eyebrow: 'For Medicare, ancillary and life agencies',
-    headline: "You're not just losing sales. You're losing visibility into why.",
+    headline: "You're not just losing sales.",
+    headlineAccent: "You're losing visibility into why.",
     subhead:
       'Zenyra Intelligence shows agency owners and sales managers where revenue leaks inside the sales process, and what to change this week.',
     primary: { label: 'Get a free Agency Revenue Leak Audit', to: '/audit' } as Cta,
@@ -26,11 +27,13 @@ export const insurance = {
         eyebrow: 'Board',
         title: "See who's producing, and why",
         body: 'Live leaderboard, team goal pulse, week-over-week swings, product breakdowns, and an end-of-day summary you can send in one tap.',
+        image: '/shots/board-leaderboard.webp',
       },
       {
         eyebrow: 'Call Scorer',
         title: "Hear what's happening on calls without listening to all of them",
         body: 'Every live conversation transcribed and graded on your rubric, with the exact moment the call turned and a coaching note.',
+        image: '/shots/call-scorer-grade.webp',
       },
       {
         eyebrow: 'Pipeline',
@@ -41,6 +44,7 @@ export const insurance = {
         eyebrow: 'Medicare Mastery',
         title: 'Get new agents licensed and on the phones',
         body: 'State exam prep, Medicare telesales training and career guidance in one program.',
+        image: '/shots/medicare-mastery.webp',
         live: true,
         cta: { label: 'Enroll now', to: 'https://www.medicaremastery.app/' },
       },

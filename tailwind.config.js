@@ -14,7 +14,9 @@ export default {
           mint: '#4FD1A5', // operators accent
           ink: '#10152B', // body text
           muted: '#4A5170', // secondary text on light
-          page: '#F6F7FB', // page background
+          page: '#F8F9FD', // page background
+          blue: '#2563EB', // gradient start
+          purple: '#7C3AED', // gradient end
           border: '#E2E5F0', // card borders on light
           mist: '#C9CEE6', // secondary text on navy
           dim: '#9AA2C7', // tertiary text on navy
@@ -22,7 +24,8 @@ export default {
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
-        display: ['"Space Grotesk"', 'Inter', 'sans-serif'],
+        // Headlines use Inter in heavy weights with tight tracking (see .font-display in index.css).
+        display: ['Inter', 'system-ui', 'sans-serif'],
       },
     },
   },
