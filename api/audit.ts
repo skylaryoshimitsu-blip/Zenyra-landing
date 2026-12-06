@@ -1,4 +1,4 @@
-import { buildMoves, type Summary } from './_lib/moves';
+import { buildMoves, type Summary } from './_lib/moves.js';
 
 // POST /api/audit
 // Without contact details: returns the first move only (the free preview).
