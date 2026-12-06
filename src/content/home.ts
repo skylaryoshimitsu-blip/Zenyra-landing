@@ -27,7 +27,6 @@ export const home = {
 
   router: {
     heading: 'What do you run?',
-    // Operators and Services cards point to /book until their pages ship in Phase 2.
     cards: [
       {
         eyebrow: 'Primary',
@@ -39,13 +38,13 @@ export const home = {
         eyebrow: 'Operators',
         title: 'Vending and route businesses',
         body: 'Exact shopping and restock lists, item and machine leaderboards, and reports that come to you.',
-        cta: { label: 'Talk to us →', to: '/book' },
+        cta: { label: 'See operators →', to: '/operators' },
       },
       {
         eyebrow: 'Everyone else',
         title: 'Small and mid-size teams',
         body: 'Custom dashboards, workflow automation, websites and content that posts itself.',
-        cta: { label: 'Talk to us →', to: '/book' },
+        cta: { label: 'See services →', to: '/services' },
       },
     ] as Card[],
   },

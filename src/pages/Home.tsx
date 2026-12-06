@@ -103,7 +103,10 @@ export function Home() {
       {/* Products */}
       <section>
         <div className="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-16 md:px-8">
-          <h2 className="font-display text-3xl font-extrabold leading-tight md:text-[44px]">{products.heading}</h2>
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <h2 className="font-display text-3xl font-extrabold leading-tight md:text-[44px]">{products.heading}</h2>
+            <CtaLink to="/products" variant="text">All products →</CtaLink>
+          </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {products.items.map((p) => (
               <div key={p.title} className="flex flex-col gap-2 rounded-2xl border border-zen-border/70 bg-white p-5 shadow-card">
@@ -134,7 +137,10 @@ export function Home() {
       {/* Work: renders only approved case studies */}
       {cases.length > 0 && (
         <section className="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-16 md:px-8">
-          <h2 className="font-display text-3xl font-extrabold leading-tight md:text-[44px]">{work.heading}</h2>
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <h2 className="font-display text-3xl font-extrabold leading-tight md:text-[44px]">{work.heading}</h2>
+            <CtaLink to="/work" variant="text">See all work →</CtaLink>
+          </div>
           <div className="grid gap-5 md:grid-cols-3">
             {cases.map((c) => (
               <article key={c.label} className="overflow-hidden rounded-[18px] border border-zen-border/70 bg-white shadow-card">

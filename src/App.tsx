@@ -4,6 +4,11 @@ import { Home } from './pages/Home';
 import { Insurance } from './pages/Insurance';
 import { Audit } from './pages/Audit';
 import { Book } from './pages/Book';
+import { Operators } from './pages/Operators';
+import { Products } from './pages/Products';
+import { Services } from './pages/Services';
+import { Work } from './pages/Work';
+import { About } from './pages/About';
 import { ComingSoon } from './pages/ComingSoon';
 
 export default function App() {
@@ -14,6 +19,11 @@ export default function App() {
         <Route path="/insurance" element={<Insurance />} />
         <Route path="/audit" element={<Audit />} />
         <Route path="/book" element={<Book />} />
+        <Route path="/operators" element={<Operators />} />
+        <Route path="/products" element={<Products />} />
+        <Route path="/services" element={<Services />} />
+        <Route path="/work" element={<Work />} />
+        <Route path="/about" element={<About />} />
         <Route path="*" element={<ComingSoon title="Page not found" />} />
       </Route>
     </Routes>

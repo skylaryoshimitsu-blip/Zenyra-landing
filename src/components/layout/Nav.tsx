@@ -2,10 +2,13 @@ import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 
-// Phase 1 links only. Operators, Products, Services, Work and About are added in Phase 2.
 const links = [
   { to: '/insurance', label: 'Insurance' },
-  { to: '/audit', label: 'Free audit' },
+  { to: '/operators', label: 'Operators' },
+  { to: '/products', label: 'Products' },
+  { to: '/services', label: 'Services' },
+  { to: '/work', label: 'Work' },
+  { to: '/about', label: 'About' },
 ];
 
 export function Nav() {
@@ -21,7 +24,7 @@ export function Nav() {
           <img src="/brand/zenyra-wordline.png" alt="" width="1776" height="96" className="hidden h-[18px] w-auto md:block" />
         </Link>
 
-        <div className="hidden items-center gap-7 text-[15px] md:flex">
+        <div className="hidden items-center gap-6 text-[15px] lg:flex">
           {links.map((l) => (
             <NavLink
               key={l.to}
@@ -41,14 +44,14 @@ export function Nav() {
           aria-label={open ? 'Close menu' : 'Open menu'}
           aria-expanded={open}
           onClick={() => setOpen(!open)}
-          className="flex h-11 w-11 items-center justify-center rounded-[10px] border border-zen-border md:hidden"
+          className="flex h-11 w-11 items-center justify-center rounded-[10px] border border-zen-border lg:hidden"
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>
 
       {open && (
-        <div className="flex flex-col gap-1 border-t border-zen-border px-5 pb-5 pt-3 md:hidden">
+        <div className="flex flex-col gap-1 border-t border-zen-border px-5 pb-5 pt-3 lg:hidden">
           {links.map((l) => (
             <NavLink key={l.to} to={l.to} onClick={() => setOpen(false)} className="py-3 text-zen-muted">
               {l.label}

@@ -8,7 +8,7 @@ export const site = {
   medicareMasteryUrl: 'https://www.medicaremastery.app/',
 };
 
-export const meta: Record<'home' | 'insurance' | 'audit' | 'book', PageMeta> = {
+export const meta: Record<'home' | 'insurance' | 'audit' | 'book' | 'operators' | 'products' | 'services' | 'work' | 'about', PageMeta> = {
   home: {
     title: 'Zenyra Intelligence — Decision systems for teams that run on numbers',
     description:
@@ -23,6 +23,26 @@ export const meta: Record<'home' | 'insurance' | 'audit' | 'book', PageMeta> = {
     title: 'Free Agency Revenue Leak Audit — Zenyra Intelligence',
     description:
       'Drop in a CSV of submissions and see best hours, product mix, carrier concentration and your top three moves instantly.',
+  },
+  operators: {
+    title: 'Zenyra for Vending and Route Operators',
+    description: 'Exact shopping and restock lists, item and machine leaderboards, and daily reports from your machine sales. No typing sales in by hand.',
+  },
+  products: {
+    title: 'Products — Board, Call Scorer, Pipeline, Medicare Mastery',
+    description: 'Sales leaderboards, call grading, a prospecting CRM and Medicare licensing prep, built on the sales floor they are meant for.',
+  },
+  services: {
+    title: 'Services — Custom Platforms, Automation and Reporting',
+    description: 'Custom platforms, AI agents, insight reports, websites and content automation for small and mid-size teams.',
+  },
+  work: {
+    title: 'Work — Zenyra Intelligence',
+    description: 'Real systems running today across insurance, vending and contractor services.',
+  },
+  about: {
+    title: 'About — Zenyra Intelligence',
+    description: 'Built inside Medicare by a founder who spent nine years on the phones. Built for what actually happens.',
   },
   book: {
     title: 'Book a call — Zenyra Intelligence',
