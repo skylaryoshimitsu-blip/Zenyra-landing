@@ -13,10 +13,10 @@ export const home = {
     movesTag: 'Example',
     // True facts only; no client numbers.
     stats: [
-      { value: '11', label: 'SalesPlates checked on every scored call' },
-      { value: '3', label: 'Next moves from one CSV, in seconds' },
-      { value: '0', label: 'Files uploaded. Your audit stays in your browser' },
-      { value: '4', label: 'Tools live: Board, Call Scorer, Pipeline, Medicare Mastery' },
+      { value: '9 yrs', label: 'Selling Medicare on the phones' },
+      { value: '4', label: 'Products live and in use' },
+      { value: '3', label: 'Industries served: insurance, vending, contractor services' },
+      { value: 'Free', label: 'Instant revenue audit, nothing uploaded' },
     ],
     moves: [
       { title: 'Move two dialers to ancillary from 12–3pm ET', note: 'Your best close window this week', tone: 'amber' },
@@ -115,7 +115,7 @@ export const home = {
 
   founder: {
     quote:
-      'I spent five years on the phones selling Medicare. Every tool we used was built for somebody else\'s business. So I started building the ones the floor actually needed.',
+      'I spent nine years on the phones selling Medicare. Every tool we used was built for somebody else\'s business. So I started building the ones the floor actually needed.',
     name: 'Tahj "Golden" Williams, founder',
   },
 
