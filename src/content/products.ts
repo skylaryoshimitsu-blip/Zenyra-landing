@@ -52,6 +52,8 @@ export const products = {
         'Follow-up reminders and a daily digest keep warm leads from going cold.',
         'Outreach calls are scored, so setters get better too.',
       ],
+      image: '/shots/pipeline-command-center.webp',
+      imageAlt: 'Pipeline Command Center with prospect funnel and call scoring (demo data)',
     },
     {
       name: 'Medicare Mastery',

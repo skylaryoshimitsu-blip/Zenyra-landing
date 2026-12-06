@@ -39,6 +39,7 @@ export const insurance = {
         eyebrow: 'Pipeline',
         title: 'Fill the calendar',
         body: 'Prospect lists, lead scores, follow-up reminders and a daily digest, so no warm lead goes cold.',
+        image: '/shots/pipeline-command-center.webp',
       },
       {
         eyebrow: 'Medicare Mastery',
