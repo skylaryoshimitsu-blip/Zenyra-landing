@@ -71,13 +71,15 @@ export async function POST(request: Request) {
         method: 'POST',
         headers: {
           apikey: SUPABASE_SERVICE_ROLE_KEY,
-          authorization: `Bearer ${SUPABASE_SERVICE_ROLE_KEY}`,
+          // Legacy service_role keys are JWTs and also go in Authorization.
+          // Newer sb_secret_ keys are not JWTs and must only be sent as apikey.
+          ...(SUPABASE_SERVICE_ROLE_KEY.startsWith('eyJ') ? { authorization: `Bearer ${SUPABASE_SERVICE_ROLE_KEY}` } : {}),
           'content-type': 'application/json',
           prefer: 'return=minimal',
         },
         body: JSON.stringify(lead),
-      }).then((r) => {
-        if (!r.ok) console.error('site_leads insert failed', r.status);
+      }).then(async (r) => {
+        if (!r.ok) console.error('site_leads insert failed', r.status, await r.text());
       }),
     );
   }
