@@ -6,7 +6,9 @@ import { forServer, peakWindow, summarize } from '../lib/audit/summarize';
 import { sampleRows } from '../lib/audit/sample';
 import type { AuditRow, AuditSummary, FieldKey, Mapping, Move } from '../lib/audit/types';
 import { usePageMeta } from '../lib/usePageMeta';
-import { meta } from '../content/site';
+import { meta, site } from '../content/site';
+import { readTracking, type Tracking } from '../lib/audit/tracking';
+import { sensitiveColumns } from '../../api/_lib/sensitive';
 
 const usd = (x: number) => `$${Math.round(x).toLocaleString('en-US')}`;
 const pct = (x: number) => `${Math.round(x * 100)}%`;
@@ -20,6 +22,7 @@ export function Audit() {
   const [mapping, setMapping] = useState<Mapping>({});
   const [editing, setEditing] = useState(false);
   const [error, setError] = useState('');
+  const tracking = useMemo(() => readTracking(), []);
 
   const rows: AuditRow[] = useMemo(() => {
     if (!source) return [];
@@ -34,6 +37,8 @@ export function Audit() {
     if (!/\.csv$/i.test(file.name)) return setError('Please choose a .csv file. In Excel or Google Sheets: File › Download › CSV.');
     try {
       const { headers, data } = await parseCsv(file);
+      const sensitive = sensitiveColumns(headers);
+      if (sensitive.length) return setError(audit.sensitive(sensitive));
       if (!data.length) return setError('That file has no rows.');
       const map = guessMapping(headers);
       setMapping(map);
@@ -94,7 +99,14 @@ export function Audit() {
           <p className="rounded-2xl border border-zen-border bg-white p-5">{audit.missing}</p>
         )}
 
-        {summary && <Report summary={summary} sample={source?.kind === 'sample'} />}
+        {summary && (
+          <Report
+            summary={summary}
+            sample={source?.kind === 'sample'}
+            columns={source?.kind === 'file' ? source.headers : []}
+            tracking={tracking}
+          />
+        )}
       </div>
     </>
   );
@@ -254,8 +266,19 @@ function Hours({ summary }: { summary: AuditSummary }) {
   );
 }
 
-function Report({ summary, sample }: { summary: AuditSummary; sample: boolean }) {
+function Report({
+  summary,
+  sample,
+  columns,
+  tracking,
+}: {
+  summary: AuditSummary;
+  sample: boolean;
+  columns: string[];
+  tracking: Tracking;
+}) {
   const [moves, setMoves] = useState<Move[]>([]);
+  const [booking, setBooking] = useState(site.bookingUrl);
   const [locked, setLocked] = useState(2);
   const [unlocked, setUnlocked] = useState(false);
   const [sending, setSending] = useState(false);
@@ -288,12 +311,28 @@ function Report({ summary, sample }: { summary: AuditSummary; sample: boolean })
       const r = await fetch('/api/audit', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ summary: payload, sample, name: form.get('name'), agency: form.get('agency'), email: form.get('email') }),
+        body: JSON.stringify({
+          summary: payload,
+          sample,
+          name: form.get('name'),
+          agency: form.get('agency'),
+          email: form.get('email'),
+          columns,
+          ...tracking,
+        }),
       });
       const d = await r.json();
       if (!r.ok) throw new Error(d.error || 'Something went wrong.');
       setMoves(d.moves);
       setUnlocked(true);
+      // Book from the report with their details already filled in.
+      const params = new URLSearchParams();
+      for (const k of ['name', 'email'] as const) {
+        const v = String(form.get(k) ?? '').trim();
+        if (v) params.set(k, v);
+      }
+      if (tracking.ref) params.set('metadata[ref]', tracking.ref);
+      setBooking(`${site.bookingUrl}?${params}`);
     } catch (err) {
       setFormError(err instanceof Error ? err.message : 'Something went wrong.');
     } finally {
@@ -358,7 +397,7 @@ function Report({ summary, sample }: { summary: AuditSummary; sample: boolean })
               <button type="button" onClick={() => window.print()} className="mt-2 rounded-xl bg-zen-violet px-5 py-3.5 font-semibold hover:bg-[#6a5af0]">
                 Download PDF
               </button>
-              <CtaLink to="/book" variant="on-color">Book a call</CtaLink>
+              <CtaLink to={booking} variant="on-color">Book a call</CtaLink>
             </>
           ) : (
             <form onSubmit={unlock} className="flex flex-col gap-2.5">

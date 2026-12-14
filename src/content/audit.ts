@@ -3,7 +3,7 @@ export const audit = {
   intro: {
     heading: 'See where your revenue is leaking. Instantly.',
     body: 'Drop in one month of submissions as a CSV. Your report builds right here: best hours, product mix, agent spread, carrier concentration and your top three moves.',
-    fine: 'Your file stays in your browser. Leave out client names; we only need date, agent, product, carrier and premium.',
+    fine: 'Your file stays in your browser. Before you upload, remove beneficiary names, birth dates, Medicare IDs and SSNs. We only need date, agent, product, carrier and premium.',
   },
   drop: {
     title: 'Drop your CSV here',
@@ -19,6 +19,8 @@ export const audit = {
     { key: 'premium', label: 'Premium', required: true, guesses: ['premium', 'annual prem', 'annual premium', 'ap', 'annualized premium'] },
     { key: 'status', label: 'Status (optional)', required: false, guesses: ['status', 'policy status', 'app status'] },
   ] as const,
+  sensitive: (columns: string[]) =>
+    `This file has columns that look like beneficiary details: ${columns.join(', ')}. Remove beneficiary names, birth dates, Medicare IDs and SSNs, save the CSV and try again.`,
   missing: "This file is missing a column we need. Here's what we look for: date, agent, product, carrier and premium.",
   report: {
     ready: 'Your report is ready.',
