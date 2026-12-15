@@ -33,7 +33,7 @@ This Agreement governs every way you encounter Zenyra's systems: visiting zenyra
 
 **2.6 No residuals.** You may not use information retained in the unaided memory of you or your Representatives to do anything this Agreement otherwise prohibits. Any "residuals" right is expressly excluded.
 
-**2.7 Duration.** These obligations last during your relationship with Zenyra and for \[five (5)\] years after it ends. For trade secrets, they last for as long as the information remains a trade secret under applicable law.
+**2.7 Duration.** These obligations last during your relationship with Zenyra and for five (5) years after it ends. For trade secrets, they last for as long as the information remains a trade secret under applicable law.
 
 **2.8 Whistleblower notice.** Nothing in this Agreement prevents you from reporting possible violations of law to a government agency, or from making disclosures protected under whistleblower laws. Under the U.S. Defend Trade Secrets Act (18 U.S.C. § 1833(b)), an individual is not liable for disclosing a trade secret in confidence to a government official or attorney solely to report or investigate a suspected violation of law, or in a sealed court filing.
 
@@ -48,7 +48,7 @@ This Agreement governs every way you encounter Zenyra's systems: visiting zenyra
 - keep each login to one named individual;
 - follow Zenyra's documentation, usage limits and reasonable instructions;
 - comply with all laws that apply to your use, including insurance marketing, telemarketing, privacy and data protection laws, and CMS rules where they apply;
-- promptly report any bug, security weakness or suspected misuse to Zenyra at \[security@zenyra.app\].
+- promptly report any bug, security weakness or suspected misuse to Zenyra at team@zenyra.app.
 
 **3.3 Tools Zenyra lets you use.** Where Zenyra provides templates, scripts, scorecards, frameworks, exports or reports, you may use them only inside your own business while your access is active. You may not republish, resell, white-label, or distribute them, or use them to train others outside your organization, without Zenyra's written consent.
 
@@ -101,13 +101,13 @@ You will not, and will not allow, assist or encourage any Representative or thir
 
 **5.1 Purpose.** You acknowledge that Zenyra Materials include trade secrets, including the logic, data organization and decision frameworks behind the Platform, and that a Demonstration exposes them. The covenants in this Section exist to protect those trade secrets and are limited to that purpose.
 
-**5.2 Restricted development.** During your access and for \[twenty-four (24)\] months after your last Demonstration or access, whichever is later, you will not, directly or through any Representative or third party, develop, commission, fund, launch or materially contribute to a Competing Product that uses, embodies or was informed by any Confidential Information.
+**5.2 Restricted development.** During your access and for twenty-four (24) months after your last Demonstration or access, whichever is later, you will not, directly or through any Representative or third party, develop, commission, fund, launch or materially contribute to a Competing Product that uses, embodies or was informed by any Confidential Information.
 
 **5.3 Presumption and burden.** If, within that period, you or anyone acting for you launches or begins building a Competing Product with features, workflows or design substantially similar to what you saw in a Demonstration or in the Platform, you agree that it is presumed to have been informed by Confidential Information, and you bear the burden of proving independent development with contemporaneous written records created by people who had no access to Confidential Information.
 
 **5.4 Clean-room requirement.** If you intend to build or buy any Competing Product during that period, you will first notify Zenyra in writing and ensure no person who attended a Demonstration or accessed the Platform takes part in its specification, design, selection or development.
 
-**5.5 Non-solicitation.** During your access and for \[twelve (12)\] months after, you will not solicit or hire, directly or indirectly, any employee, contractor or developer who has worked on the Platform, to build or work on a Competing Product. General job ads not targeted at those people are not solicitation.
+**5.5 Non-solicitation.** During your access and for twelve (12) months after, you will not solicit or hire, directly or indirectly, any employee, contractor or developer who has worked on the Platform, to build or work on a Competing Product. General job ads not targeted at those people are not solicitation.
 
 **5.6 Not a general non-compete.** Nothing in this Section stops you from operating your insurance or other business, from buying a competitor's existing commercially available product that was developed without Confidential Information, or from working for anyone. It restricts only the use of Zenyra's Confidential Information and trade secrets.
 
@@ -121,7 +121,7 @@ You will not, and will not allow, assist or encourage any Representative or thir
 
 **6.4 Usage and aggregate data.** Zenyra may collect and use data about how the Platform is used, and may create de-identified and aggregated data from Customer Data, to operate, secure, improve and develop its products and to produce benchmarks, provided that such data does not identify you, your agents or any individual consumer.
 
-**6.5 Your marks.** You own your own names and logos. During your subscription, you permit Zenyra to identify you as a customer \[only with your prior written approval\].
+**6.5 Your marks.** You own your own names and logos. During your subscription, you permit Zenyra to identify you as a customer only with your prior written approval.
 
 ## 7. Customer Data and Compliance
 
@@ -133,27 +133,27 @@ You will not, and will not allow, assist or encourage any Representative or thir
 
 **7.4 Demo and sandbox data.** Data shown in Demonstrations or sandbox environments may be sample, anonymized or synthetic data. It is Confidential Information, and you will not copy or retain it.
 
-**7.5 Privacy Policy.** Zenyra's handling of personal information is described in its Privacy Policy at \[zenyra.app/privacy\].
+**7.5 Privacy Policy.** Zenyra's handling of personal information is described in its Privacy Policy at zenyra.app/privacy.
 
 ## 8. Accounts, Security, Monitoring and Audit
 
-**8.1 Credentials.** You are responsible for all activity under your accounts. Keep credentials secret, and notify Zenyra within \[24 hours\] of any suspected unauthorized access or disclosure.
+**8.1 Credentials.** You are responsible for all activity under your accounts. Keep credentials secret, and notify Zenyra within 24 hours of any suspected unauthorized access or disclosure.
 
 **8.2 Monitoring.** You acknowledge that Zenyra logs and monitors Platform access and activity, including logins, IP addresses, devices, pages viewed, exports and session duration, and may apply visible or invisible watermarks or unique identifiers to screens, documents and exports to trace leaks. Zenyra may record its own side of Demonstrations and keep attendance records. Zenyra may use these records as evidence of compliance or breach.
 
 **8.3 Attendance.** Only individuals named in the Demonstration invitation may attend. Every attendee must identify themselves by full name and company on request. Zenyra may remove any attendee and end any Demonstration at any time.
 
-**8.4 Compliance certificate and audit.** On Zenyra's written request, you will, within \[10\] business days, (a) certify in writing, signed by an officer, your compliance with Sections 2, 4 and 5; and (b) where Zenyra has a reasonable, good-faith basis to suspect a breach, give Zenyra or an independent auditor it appoints reasonable access to records, systems and personnel needed to verify compliance. If an audit confirms a material breach, you will pay the audit's costs.
+**8.4 Compliance certificate and audit.** On Zenyra's written request, you will, within 10 business days, (a) certify in writing, signed by an officer, your compliance with Sections 2, 4 and 5; and (b) where Zenyra has a reasonable, good-faith basis to suspect a breach, give Zenyra or an independent auditor it appoints reasonable access to records, systems and personnel needed to verify compliance. If an audit confirms a material breach, you will pay the audit's costs.
 
 ## 9. Demonstrations, Trials and Pilots
 
 **9.1 No obligation.** A Demonstration, trial or pilot creates no obligation for either party to enter a paid subscription, and no right for you to continued access.
 
-**9.2 Access period.** Trial and pilot access lasts only for the period Zenyra states in writing (for pilots, typically \[30\] days). Zenyra may shorten, extend, suspend or end it at any time, with or without cause.
+**9.2 Access period.** Trial and pilot access lasts only for the period Zenyra states in writing (for pilots, typically 30 days). Zenyra may shorten, extend, suspend or end it at any time, with or without cause.
 
 **9.3 Pre-release features.** Features shown in Demonstrations or offered in trials may be unreleased, experimental or subject to change, and may never be released. Zenyra may limit which features a pilot or trial account can see, and may withhold features from any customer until a paid subscription or other agreement is in place.
 
-**9.4 No service commitments.** Demonstrations, trials and pilots are provided "as is", without uptime, support or data-retention commitments. Zenyra may delete trial and pilot data \[30\] days after access ends.
+**9.4 No service commitments.** Demonstrations, trials and pilots are provided "as is", without uptime, support or data-retention commitments. Zenyra may delete trial and pilot data 30 days after access ends.
 
 **9.5 Paid subscriptions.** If you subscribe, Sections 15 to 17 and your order form govern fees and service. The order form controls on price, plan and term. Where an order form or any other agreement conflicts with this Agreement on confidentiality, intellectual property or restricted use, whichever gives Zenyra greater protection controls.
 
@@ -161,23 +161,21 @@ You will not, and will not allow, assist or encourage any Representative or thir
 
 **10.1 Suspension and termination.** If Zenyra reasonably believes you have breached Sections 2 through 8, it may immediately, without notice or liability, suspend or terminate any or all access, cancel scheduled Demonstrations, and end any pilot or subscription. Fees already paid are not refunded where termination results from your breach.
 
-**10.2 Injunctive relief.** You agree that a breach or threatened breach of Sections 2, 4, 5 or 6 would cause Zenyra irreparable harm that money cannot adequately remedy. Zenyra is entitled to temporary, preliminary and permanent injunctive relief and specific performance, without posting a bond (or, where a bond is required, with a bond of no more than \[$1,000\]) and without proving actual damages, in addition to every other remedy.
+**10.2 Injunctive relief.** You agree that a breach or threatened breach of Sections 2, 4, 5 or 6 would cause Zenyra irreparable harm that money cannot adequately remedy. Zenyra is entitled to temporary, preliminary and permanent injunctive relief and specific performance, without posting a bond (or, where a bond is required, with a bond of no more than $1,000) and without proving actual damages, in addition to every other remedy.
 
 **10.3 Damages and disgorgement.** Zenyra may recover its actual damages, and you will account for and pay over to Zenyra all revenue, profits, savings and other benefits you or anyone acting with you obtain from a breach, including from any Derivative Work or Competing Product.
 
-**10.4 \[Optional\] Liquidated damages.** \[Because the harm from unauthorized replication is difficult to calculate at signing, if you or your Representatives develop, commission or launch a Competing Product in breach of Section 5, you will pay Zenyra liquidated damages of \[$\_\_\_\_\], which the parties agree is a reasonable estimate of minimum harm and not a penalty. This amount does not limit injunctive relief or disgorgement under Section 10.3.\]
+**10.4 Return and destruction.** On termination or on Zenyra's request, you will within 5 business days stop all use of the Platform, return or destroy all Confidential Information and Zenyra Materials (including notes, recordings, screenshots, exports and AI chat histories containing them), and certify in writing that you have done so.
 
-**10.5 Return and destruction.** On termination or on Zenyra's request, you will within \[5\] business days stop all use of the Platform, return or destroy all Confidential Information and Zenyra Materials (including notes, recordings, screenshots, exports and AI chat histories containing them), and certify in writing that you have done so.
+**10.5 Legal fees.** If Zenyra prevails, in whole or in part, in any action to enforce this Agreement, you will pay Zenyra's reasonable attorneys' fees, expert fees, investigation costs and court or arbitration costs.
 
-**10.6 Legal fees.** If Zenyra prevails, in whole or in part, in any action to enforce this Agreement, you will pay Zenyra's reasonable attorneys' fees, expert fees, investigation costs and court or arbitration costs.
-
-**10.7 Other remedies.** Zenyra's rights under this Agreement are cumulative and in addition to its rights under trade secret law (including the Defend Trade Secrets Act and Wyoming's Uniform Trade Secrets Act), copyright law, trademark law, computer misuse law and unfair competition law. Zenyra may report unlawful access to authorities and may notify your organization of a breach by an individual acting for it.
+**10.6 Other remedies.** Zenyra's rights under this Agreement are cumulative and in addition to its rights under trade secret law (including the Defend Trade Secrets Act and Wyoming's Uniform Trade Secrets Act), copyright law, trademark law, computer misuse law and unfair competition law. Zenyra may report unlawful access to authorities and may notify your organization of a breach by an individual acting for it.
 
 ## 11. Disclaimers, Limitation of Liability and Indemnity
 
 **11.1 Disclaimer.** EXCEPT AS EXPRESSLY STATED IN A SIGNED ORDER FORM, THE PLATFORM, DEMONSTRATIONS AND ALL ZENYRA MATERIALS ARE PROVIDED "AS IS" AND "AS AVAILABLE". ZENYRA DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT AND ACCURACY. AI-generated scores, coaching, analytics and recommendations may be inaccurate, are not legal, compliance or financial advice, and must be reviewed by you before you rely on them. You remain solely responsible for your agents' conduct and your regulatory compliance.
 
-**11.2 Limitation of liability.** TO THE MAXIMUM EXTENT PERMITTED BY LAW, ZENYRA WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, REVENUE, COMMISSIONS, DATA OR GOODWILL. ZENYRA'S TOTAL LIABILITY ARISING OUT OF OR RELATING TO THIS AGREEMENT WILL NOT EXCEED THE FEES YOU PAID ZENYRA IN THE \[12\] MONTHS BEFORE THE CLAIM, OR \[$100\] IF YOU PAID NO FEES.
+**11.2 Limitation of liability.** TO THE MAXIMUM EXTENT PERMITTED BY LAW, ZENYRA WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, REVENUE, COMMISSIONS, DATA OR GOODWILL. ZENYRA'S TOTAL LIABILITY ARISING OUT OF OR RELATING TO THIS AGREEMENT WILL NOT EXCEED THE FEES YOU PAID ZENYRA IN THE 12 MONTHS BEFORE THE CLAIM, OR $100 IF YOU PAID NO FEES.
 
 **11.3 No cap on your breach.** The limits in Section 11.2 do not limit your liability for breach of Sections 2, 4, 5 or 6, for your indemnity obligations, or for infringement or misappropriation of Zenyra's intellectual property.
 
@@ -195,9 +193,9 @@ You will not, and will not allow, assist or encourage any Representative or thir
 
 **13.1 Governing law.** This Agreement is governed by the laws of the State of Wyoming and applicable U.S. federal law, without regard to conflict-of-laws rules.
 
-**13.2 Arbitration.** Except as stated in Section 13.3, any dispute arising out of or relating to this Agreement will be resolved by confidential, binding arbitration administered by \[the American Arbitration Association under its Commercial Arbitration Rules\], before one arbitrator, seated in \[Cheyenne, Wyoming\], and conducted in English. The arbitrator may award any remedy available in court, including fees under Section 10.6. Judgment on the award may be entered in any court with jurisdiction.
+**13.2 Arbitration.** Except as stated in Section 13.3, any dispute arising out of or relating to this Agreement will be resolved by confidential, binding arbitration administered by the American Arbitration Association under its Commercial Arbitration Rules, before one arbitrator, seated in Cheyenne, Wyoming, and conducted in English. The arbitrator may award any remedy available in court, including fees under Section 10.5. Judgment on the award may be entered in any court with jurisdiction.
 
-**13.3 Court relief for Zenyra's IP.** Zenyra may bring an action in any court of competent jurisdiction, anywhere you or your assets are located, for injunctive relief, or for claims of breach of Sections 2, 4, 5 or 6, or misappropriation or infringement of its intellectual property. You consent to the personal jurisdiction of the state and federal courts located in \[Laramie County\], Wyoming for those actions and waive any objection based on venue or inconvenient forum.
+**13.3 Court relief for Zenyra's IP.** Zenyra may bring an action in any court of competent jurisdiction, anywhere you or your assets are located, for injunctive relief, or for claims of breach of Sections 2, 4, 5 or 6, or misappropriation or infringement of its intellectual property. You consent to the personal jurisdiction of the state and federal courts located in Laramie County, Wyoming for those actions and waive any objection based on venue or inconvenient forum.
 
 **13.4 No class actions; jury waiver.** Claims may be brought only in an individual capacity, not as a class or representative action. TO THE EXTENT PERMITTED BY LAW, EACH PARTY WAIVES ANY RIGHT TO A JURY TRIAL.
 
@@ -215,7 +213,7 @@ You will not, and will not allow, assist or encourage any Representative or thir
 
 **14.5 No waiver.** A failure or delay in enforcing any right is not a waiver of it.
 
-**14.6 Notices.** Notices to Zenyra must be sent to \[legal@zenyra.app\] and \[registered agent address\]. Notices to you may be sent to the email address you gave Zenyra.
+**14.6 Notices.** Notices to Zenyra must be sent to team@zenyra.app and to Zenyra Intelligence LLC, c/o Northwest Registered Agent, 30 N Gould St Ste N, Sheridan, WY 82801. Notices to you may be sent to the email address you gave Zenyra.
 
 **14.7 Electronic acceptance.** This Agreement may be accepted electronically, by click-through, and in counterparts. Electronic acceptance and Zenyra's records of it are binding and admissible to the same extent as a signed paper original.
 
@@ -229,25 +227,25 @@ You will not, and will not allow, assist or encourage any Representative or thir
 
 **15.1 Order forms.** Your plan, price, products, number of users and term are set out in an order form, which may be a signed quote, a proposal you accept by email, or a checkout or payment link you complete.
 
-**15.2 Fees.** Fees are in U.S. dollars and are billed in advance, monthly unless your order form says otherwise. Payment is made by card or bank transfer through Zenyra's payment processor, or by invoice due within \[7\] days. You authorize Zenyra and its payment processor to charge your saved payment method for recurring fees. Pilots are free unless your order form says otherwise, and a pilot never converts to a paid plan without your acceptance.
+**15.2 Fees.** Fees are in U.S. dollars and are billed in advance, monthly unless your order form says otherwise. Payment is made by card or bank transfer through Zenyra's payment processor, or by invoice due within 7 days. You authorize Zenyra and its payment processor to charge your saved payment method for recurring fees. Pilots are free unless your order form says otherwise, and a pilot never converts to a paid plan without your acceptance.
 
-**15.3 Late payment.** Overdue amounts bear interest at the lesser of 1.5% per month or the highest rate the law allows. If any amount is more than \[10\] days overdue, Zenyra may suspend access after giving you notice. You will pay reasonable costs of collecting overdue amounts. Suspension for non-payment does not stop fees from accruing.
+**15.3 Late payment.** Overdue amounts bear interest at the lesser of 1.5% per month or the highest rate the law allows. If any amount is more than 10 days overdue, Zenyra may suspend access after giving you notice. You will pay reasonable costs of collecting overdue amounts. Suspension for non-payment does not stop fees from accruing.
 
 **15.4 Taxes.** Fees do not include taxes. You are responsible for all sales, use, value-added, withholding and similar taxes on your purchases, except taxes on Zenyra's income.
 
-**15.5 Renewal and cancellation.** Subscriptions renew automatically for the same period (monthly or annual) unless either party gives notice of non-renewal at least \[30\] days before the current period ends. You may cancel by emailing \[billing@zenyra.app\] or through your account settings. Cancellation takes effect at the end of the paid period.
+**15.5 Renewal and cancellation.** Subscriptions renew automatically for the same period (monthly or annual) unless either party gives notice of non-renewal at least 30 days before the current period ends. You may cancel by emailing team@zenyra.app or through your account settings. Cancellation takes effect at the end of the paid period.
 
 **15.6 No refunds.** Fees are non-refundable, including for partial periods, unused users or features, except where the law requires a refund or your order form says otherwise. Downgrades take effect at the next renewal.
 
-**15.7 Price changes.** Zenyra may change prices by giving at least \[30\] days' notice. New prices apply from your next renewal. Any founder or grandfathered rate in your order form is honored for the period it states.
+**15.7 Price changes.** Zenyra may change prices by giving at least 30 days' notice. New prices apply from your next renewal. Any founder or grandfathered rate in your order form is honored for the period it states.
 
-**15.8 Billing disputes.** You must raise any invoice dispute in writing within \[15\] days of the invoice date, and pay any undisputed amount on time. The parties will work in good faith to resolve the dispute.
+**15.8 Billing disputes.** You must raise any invoice dispute in writing within 15 days of the invoice date, and pay any undisputed amount on time. The parties will work in good faith to resolve the dispute.
 
 ## 16. Service and Support
 
-**16.1 Availability.** Zenyra will use commercially reasonable efforts to keep paid services available \[99%\] of each calendar month. This does not include scheduled maintenance, emergency fixes, outages of third-party providers, problems caused by you or your systems, or events under Section 16.5. No service credits apply unless your order form says so.
+**16.1 Availability.** Zenyra will use commercially reasonable efforts to keep paid services available 99% of each calendar month. This does not include scheduled maintenance, emergency fixes, outages of third-party providers, problems caused by you or your systems, or events under Section 16.5. No service credits apply unless your order form says so.
 
-**16.2 Support.** Support is available by email at \[support@zenyra.app\] during \[Monday to Friday, 9 a.m. to 6 p.m. U.S. Eastern Time\], excluding U.S. federal holidays. Zenyra aims to respond within \[one\] business day.
+**16.2 Support.** Support is available by email at team@zenyra.app during Monday to Friday, 9 a.m. to 6 p.m. U.S. Eastern Time, excluding U.S. federal holidays. Zenyra aims to respond within one business day.
 
 **16.3 Product changes.** Zenyra may update, change or discontinue features. Zenyra will not materially reduce the core functionality of your paid plan during your current paid period.
 
@@ -259,7 +257,7 @@ You will not, and will not allow, assist or encourage any Representative or thir
 
 **17.1 Export.** During your subscription you may export Customer Data using the tools the Platform provides.
 
-**17.2 After termination.** For \[30\] days after your subscription ends, you may ask Zenyra to provide an export of your Customer Data in a standard format such as CSV. After that, Zenyra will delete Customer Data from its active systems, and backups will be overwritten in the normal course within \[90\] days.
+**17.2 After termination.** For 30 days after your subscription ends, you may ask Zenyra to provide an export of your Customer Data in a standard format such as CSV. After that, Zenyra will delete Customer Data from its active systems, and backups will be overwritten in the normal course within 90 days.
 
 **17.3 What Zenyra keeps.** Zenyra may keep records needed for billing, tax, legal compliance and enforcing this Agreement (including Terms acceptance and access logs), and de-identified, aggregated data under Section 6.4.
 
@@ -273,4 +271,4 @@ You will not, and will not allow, assist or encourage any Representative or thir
 
 **18.4 Website protections.** The confidentiality, restricted-use and ownership terms of this Agreement apply to the website, its copy, design, code and the audit's logic. You may not scrape, copy or reproduce them, except to view and share pages for your own reference.
 
-**18.5 Privacy.** Zenyra's Privacy Policy at \[zenyra.app/privacy\] explains how Zenyra collects and uses personal information, and is part of this Agreement.
+**18.5 Privacy.** Zenyra's Privacy Policy at zenyra.app/privacy explains how Zenyra collects and uses personal information, and is part of this Agreement.

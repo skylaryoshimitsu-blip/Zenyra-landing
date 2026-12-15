@@ -18,7 +18,7 @@ This policy is part of, and should be read with, the [Zenyra Terms of Service](h
 | Accounts and platform use | Name, email, role, login credentials, team and agent profiles, settings, and the content you or your Customer enter, upload or connect (see Section 5). |
 | Payments | Billing name, email, company and invoice history. Card and bank details are handled by our payment processor; we do not store full card numbers. |
 | Communications | Emails, messages, support requests, survey responses and feedback you send us. |
-| Automatically | IP address, device and browser type, pages viewed, referring pages, time and date of visits, and in-product activity logs (logins, pages, exports and session length). We use privacy-focused website analytics and essential cookies or local storage needed for login and security. \[We do not use advertising cookies.\] |
+| Automatically | IP address, device and browser type, pages viewed, referring pages, time and date of visits, and in-product activity logs (logins, pages, exports and session length). We use privacy-focused website analytics and essential cookies or local storage needed for login and security. We do not use advertising cookies. |
 | From others | Business contact details from public sources and B2B data providers (for example, an agency's public website or professional profile) for business outreach, and information from partners who refer you to us. |
 
 ## 3. How We Use Information
@@ -34,7 +34,7 @@ We use personal information to:
 - detect, investigate and prevent fraud, abuse, security incidents, and misuse of our confidential information and intellectual property;
 - comply with law and enforce our Terms.
 
-**AI processing.** Some features, such as call transcription, call scoring, coaching notes and report recommendations, use artificial intelligence services provided by third-party vendors. Those vendors process the content only to deliver the feature to you. \[Our agreements with them do not allow them to use your content to train their models.\] AI output can be wrong; review it before relying on it.
+**AI processing.** Some features, such as call transcription, call scoring, coaching notes and report recommendations, use artificial intelligence services provided by third-party vendors. We send those vendors only the content a feature needs, and they handle it under their own data protection terms. AI output can be wrong; review it before relying on it.
 
 **Legal bases (where required).** Where laws such as the EU or UK GDPR apply, we rely on performance of a contract, our legitimate interests in running and protecting our business, your consent (which you may withdraw), and compliance with legal obligations.
 
@@ -44,7 +44,7 @@ We use personal information to:
 
 We share personal information only with:
 
-- **Service providers** that work for us under contracts limiting their use of the data, including cloud hosting and database providers, website hosting and analytics, scheduling, email, payment processing, call transcription and AI services, and team communication tools. \[A current list of our service providers is available on request at privacy@zenyra.app.\]
+- **Service providers** that work for us under contracts limiting their use of the data, including cloud hosting and database providers, website hosting and analytics, scheduling, email, payment processing, call transcription and AI services, and team communication tools. A current list of our service providers is available on request at team@zenyra.app.
 - **Your organization.** If you use Zenyra through a Customer account, that Customer's administrators can see your activity and the data in its account.
 - **Professional advisers** such as lawyers and accountants, under confidentiality duties.
 - **Legal and safety recipients**, when we believe disclosure is required by law, court order or legal process, or is needed to protect our rights, intellectual property, users or the public, including to enforce our Terms.
@@ -67,12 +67,12 @@ We share personal information only with:
 
 | Information | How long we keep it |
 | --- | --- |
-| Booking, demo attendance and Terms acceptance records | For the life of our relationship plus \[6\] years, to prove acceptance and protect our rights |
-| Free audit leads and summary numbers | \[24\] months from your last contact with us, unless you become a customer |
-| Customer account data | For the subscription, then \[30\] days for export, then deleted from active systems; backups roll off within \[90\] days |
-| Trial and pilot data | \[30\] days after access ends |
+| Booking, demo attendance and Terms acceptance records | For the life of our relationship plus 6 years, to prove acceptance and protect our rights |
+| Free audit leads and summary numbers | 24 months from your last contact with us, unless you become a customer |
+| Customer account data | For the subscription, then 30 days for export, then deleted from active systems; backups roll off within 90 days |
+| Trial and pilot data | 30 days after access ends |
 | Billing records | As long as tax and accounting laws require |
-| Security and access logs | \[12\] months, longer if needed for an investigation |
+| Security and access logs | 12 months, longer if needed for an investigation |
 
 **6.2 Security.** We use reasonable administrative, technical and physical safeguards, including encryption in transit, access controls, database row-level security and activity logging. No system is perfectly secure. If we learn of a breach affecting your personal information, we will notify you and authorities as the law requires.
 
@@ -84,7 +84,7 @@ We share personal information only with:
 
 **7.2 Rights.** Depending on where you live, you may have the right to access, correct, delete or receive a copy of your personal information; to object to or restrict certain processing; to withdraw consent; and to appeal our decision on your request. These include rights under U.S. state privacy laws, the Philippine Data Privacy Act of 2012, and the EU and UK GDPR where they apply. We will not discriminate against you for using these rights.
 
-**7.3 How to make a request.** Email \[privacy@zenyra.app\] with your request and the email address you used with us. We will verify your identity before acting and respond within the time the law requires (generally within 30 to 45 days). An authorized agent may make a request for you with your signed permission. For data a Customer controls, see Section 5.1.
+**7.3 How to make a request.** Email team@zenyra.app with your request and the email address you used with us. We will verify your identity before acting and respond within the time the law requires (generally within 30 to 45 days). An authorized agent may make a request for you with your signed permission. For data a Customer controls, see Section 5.1.
 
 ## 8. Children
 
@@ -96,4 +96,4 @@ We may update this policy from time to time. We will post the new version with i
 
 ## 10. Contact
 
-Zenyra Intelligence LLC · \[registered agent address\] · \[privacy@zenyra.app\]
+Zenyra Intelligence LLC · c/o Northwest Registered Agent, 30 N Gould St Ste N, Sheridan, WY 82801 · team@zenyra.app
