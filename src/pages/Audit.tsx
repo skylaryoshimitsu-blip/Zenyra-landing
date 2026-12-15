@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type DragEvent, type FormEvent } from 'react';
 import { audit } from '../content/audit';
 import { CtaLink } from '../components/ui/CtaLink';
+import { TermsCheckbox } from '../components/ui/TermsCheckbox';
+import { LEGAL_VERSION } from '../content/legal';
 import { guessMapping, missingFields, parseCsv, toRows } from '../lib/audit/parse';
 import { forServer, peakWindow, summarize } from '../lib/audit/summarize';
 import { sampleRows } from '../lib/audit/sample';
@@ -260,6 +262,7 @@ function Report({ summary, sample }: { summary: AuditSummary; sample: boolean })
   const [unlocked, setUnlocked] = useState(false);
   const [sending, setSending] = useState(false);
   const [formError, setFormError] = useState('');
+  const [agreed, setAgreed] = useState(false);
 
   const payload = useMemo(() => forServer(summary), [summary]);
 
@@ -288,7 +291,15 @@ function Report({ summary, sample }: { summary: AuditSummary; sample: boolean })
       const r = await fetch('/api/audit', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ summary: payload, sample, name: form.get('name'), agency: form.get('agency'), email: form.get('email') }),
+        body: JSON.stringify({
+          summary: payload,
+          sample,
+          name: form.get('name'),
+          agency: form.get('agency'),
+          email: form.get('email'),
+          termsAccepted: agreed,
+          termsVersion: LEGAL_VERSION,
+        }),
       });
       const d = await r.json();
       if (!r.ok) throw new Error(d.error || 'Something went wrong.');
@@ -369,7 +380,10 @@ function Report({ summary, sample }: { summary: AuditSummary; sample: boolean })
               <input id="au-agency" name="agency" autoComplete="organization" required className="rounded-[10px] border border-zen-line bg-zen-navy-2 p-3 text-base text-white" />
               <label htmlFor="au-email" className="text-sm text-zen-mist">{audit.unlock.email}</label>
               <input id="au-email" name="email" type="email" autoComplete="email" required className="rounded-[10px] border border-zen-line bg-zen-navy-2 p-3 text-base text-white" />
-              <button type="submit" disabled={sending} className="mt-2 rounded-xl bg-zen-violet p-3.5 font-semibold hover:bg-[#6a5af0] disabled:opacity-60">
+              <div className="mt-2">
+                <TermsCheckbox id="au-terms" checked={agreed} onChange={setAgreed} dark />
+              </div>
+              <button type="submit" disabled={sending || !agreed} className="mt-2 rounded-xl bg-zen-violet p-3.5 font-semibold hover:bg-[#6a5af0] disabled:opacity-60">
                 {sending ? 'Unlocking…' : audit.unlock.button}
               </button>
               {formError && <p role="alert" className="text-sm text-[#FFC9B0]">{formError}</p>}

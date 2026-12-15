@@ -12,6 +12,7 @@ import { About } from './pages/About';
 import { Insights } from './pages/Insights';
 import { InsightPost } from './pages/InsightPost';
 import { ComingSoon } from './pages/ComingSoon';
+import { Legal } from './pages/Legal';
 
 export default function App() {
   return (
@@ -28,6 +29,8 @@ export default function App() {
         <Route path="/about" element={<About />} />
         <Route path="/insights" element={<Insights />} />
         <Route path="/insights/:slug" element={<InsightPost />} />
+        <Route path="/terms" element={<Legal doc="terms" />} />
+        <Route path="/privacy" element={<Legal doc="privacy" />} />
         <Route path="*" element={<ComingSoon title="Page not found" />} />
       </Route>
     </Routes>

@@ -1,4 +1,5 @@
 import { buildMoves, type Summary } from './_lib/moves.js';
+import { insertRow, requestFacts } from './_lib/supabase.js';
 
 // POST /api/audit
 // Without contact details: returns the first move only (the free preview).
@@ -30,7 +31,15 @@ export async function POST(request: Request) {
   const raw = await request.text();
   if (raw.length > 60_000) return json({ error: 'Too large' }, 413);
 
-  let body: { summary?: unknown; name?: unknown; agency?: unknown; email?: unknown; sample?: unknown };
+  let body: {
+    summary?: unknown;
+    name?: unknown;
+    agency?: unknown;
+    email?: unknown;
+    sample?: unknown;
+    termsAccepted?: unknown;
+    termsVersion?: unknown;
+  };
   try {
     body = JSON.parse(raw);
   } catch {
@@ -44,6 +53,11 @@ export async function POST(request: Request) {
 
   if (!email) return json({ moves: moves.slice(0, 1), locked: moves.length - 1 });
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ error: 'Please enter a valid email.' }, 400);
+  const termsVersion = clip(body.termsVersion, 32);
+  if (body.termsAccepted !== true || !termsVersion) {
+    return json({ error: 'Please agree to the Terms of Service and Privacy Policy to unlock your report.' }, 400);
+  }
+  const acceptedAt = new Date().toISOString();
 
   const lead = {
     source: body.sample ? 'agency_audit_sample' : 'agency_audit',
@@ -59,6 +73,8 @@ export async function POST(request: Request) {
       cancelRate: summary.cancelRate,
     },
     moves,
+    terms_version: termsVersion,
+    terms_accepted_at: acceptedAt,
   };
 
   const { SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, SITE_LEADS_WEBHOOK_URL } = process.env;
@@ -99,6 +115,18 @@ export async function POST(request: Request) {
       }).catch((e) => console.error('webhook failed', e)),
     );
   }
+  tasks.push(
+    insertRow('terms_acceptances', {
+      context: 'audit_unlock',
+      terms_version: termsVersion,
+      email,
+      name: lead.name || null,
+      company: lead.agency || null,
+      page: '/audit',
+      created_at: acceptedAt,
+      ...requestFacts(request),
+    }),
+  );
   await Promise.allSettled(tasks);
 
   return json({ moves });

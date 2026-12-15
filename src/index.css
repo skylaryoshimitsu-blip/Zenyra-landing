@@ -25,6 +25,45 @@
   }
 }
 
+/* Terms and Privacy pages, rendered from markdown */
+.legal {
+  @apply text-[15px] leading-relaxed text-zen-ink;
+}
+.legal h2 {
+  @apply font-display mb-3 mt-10 text-2xl font-extrabold first:mt-0;
+}
+.legal h3 {
+  @apply font-display mb-2 mt-6 text-lg font-bold;
+}
+.legal p,
+.legal ul,
+.legal ol,
+.legal table {
+  @apply mb-4;
+}
+.legal ul {
+  @apply list-disc pl-6;
+}
+.legal ol {
+  @apply list-decimal pl-6;
+}
+.legal li {
+  @apply mb-1.5;
+}
+.legal a {
+  @apply font-semibold text-zen-violet-dark underline;
+}
+.legal table {
+  @apply w-full border-collapse text-sm;
+}
+.legal th,
+.legal td {
+  @apply border border-zen-border p-2.5 text-left align-top;
+}
+.legal th {
+  @apply bg-zen-page font-semibold;
+}
+
 /* Audit report "Download PDF" uses the browser's print-to-PDF. */
 @media print {
   nav,

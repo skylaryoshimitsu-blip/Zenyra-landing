@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 export function SiteFooter() {
   return (
     <footer className="border-t border-zen-border bg-white text-zen-muted">
@@ -10,7 +12,11 @@ export function SiteFooter() {
           className="h-24 w-auto"
         />
         <div className="flex flex-col gap-2 md:items-end">
-          <a href="mailto:team@zenyra.app" className="hover:text-zen-ink">team@zenyra.app</a>
+          <div className="flex gap-5">
+            <Link to="/terms" className="hover:text-zen-ink">Terms</Link>
+            <Link to="/privacy" className="hover:text-zen-ink">Privacy</Link>
+            <a href="mailto:team@zenyra.app" className="hover:text-zen-ink">team@zenyra.app</a>
+          </div>
           <p>© {new Date().getFullYear()} Zenyra Intelligence LLC</p>
         </div>
       </div>
